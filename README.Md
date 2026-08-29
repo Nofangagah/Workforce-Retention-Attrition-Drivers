@@ -1,8 +1,6 @@
 #  Workforce Retention & Attrition Drivers Dashboard
 
-[![Power BI]\([https://img.shields.io/badge/Power\_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)\](https://powerbi.microsoft.com/](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black\)]\(https://powerbi.microsoft.com/))
-[![DAX]\([https://img.shields.io/badge/DAX-Data\_Analysis\_Expressions-blue?style=for-the-badge)\](https://learn.microsoft.com/en-us/dax/](https://img.shields.io/badge/DAX-Data_Analysis_Expressions-blue?style=for-the-badge\)]\(https://learn.microsoft.com/en-us/dax/))
-[![Status]\([https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)\](#](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge\)](#))
+[![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/) [![DAX](https://img.shields.io/badge/DAX-Data_Analysis_Expressions-blue?style=for-the-badge)](https://learn.microsoft.com/en-us/dax/) [![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)](#)
 
 An interactive, executive People Analytics dashboard developed in **Power BI** to evaluate voluntary employee attrition drivers, diagnose high-risk operational segments, and quantify the turnover impact of compensation and mandatory overtime policies across **1,470** employee records.
 
@@ -119,7 +117,7 @@ Avg Job Satisfaction = AVERAGE('WA\_Fn-UseC\_-HR-Employee-Attrition'[JobSatisfac
    Bash
 
    ```
-   git clone [https://github.com/your-username/ibm-hr-attrition-powerbi-dashboard.git](https://github.com/your-username/ibm-hr-attrition-powerbi-dashboard.git)
+   git clone [https://github.com/Nofangagah/Workforce-Retention-Attrition-Drivers.git](https://github.com/Nofangagah/Workforce-Retention-Attrition-Drivers.git)
 
    ```
 2. Download and install [Power BI Desktop](https://powerbi.microsoft.com/).
